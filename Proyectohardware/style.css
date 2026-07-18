@@ -291,3 +291,130 @@ nav a{
     line-height:1.5;
 
 }
+/*seccion de integrante*/
+
+.integrantes{
+
+    padding:70px 20px;
+
+    background:#f4f6f9;
+
+    text-align:center;
+
+}
+
+.integrantes h2{
+
+    color:#003366;
+
+    margin-bottom:15px;
+
+}
+
+.integrantes p{
+
+    color:#555;
+
+    margin-bottom:40px;
+
+}
+
+.contenedor-integrantes{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:40px;
+
+    flex-wrap:wrap;
+
+}
+
+.integrante{
+
+    background:white;
+
+    width:280px;
+
+    padding:30px;
+
+    border-radius:15px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,0.15);
+
+    transition:.3s;
+
+}
+
+.integrante:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.avatar{
+
+    width:90px;
+
+    height:90px;
+
+    background:#003366;
+
+    color:white;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:40px;
+
+    margin:auto;
+
+    margin-bottom:20px;
+
+}
+
+.integrante h3{
+
+    color:#003366;
+
+    margin-bottom:10px;
+
+}
+/*seccion pie de pagina*/
+.footer{
+
+    background:#003366;
+
+    color:white;
+
+    text-align:center;
+
+    padding:30px 20px;
+
+    margin-top:60px;
+
+}
+
+.footer h3{
+
+    margin-bottom:15px;
+
+    font-size:22px;
+
+}
+
+.footer p{
+
+    margin:8px 0;
+
+    line-height:1.6;
+
+    font-size:15px;
+
+}
